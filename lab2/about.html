@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Обо мне — Личный сайт</title>
+</head>
+<body>
+    <!-- Шапка страницы и навигация -->
+    <header>
+        <p>Личный сайт Вадима Ковалёва</p>
+        <nav aria-label="Основная навигация">
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="about.html">Обо мне</a></li>
+                <li><a href="friends.html">Друзья</a></li>
+                <li><a href="hobbies.html">Увлечения</a></li>
+                <li><a href="group.html">Группа</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Обо мне</h1>
+        <p><a href="#skills">Перейти к навыкам</a></p>
+
+        <section id="biography">
+            <h2>Биография</h2>
+            <article>
+                <h3>Кратко о себе</h3>
+                <figure>
+                    <img src="images/avatar.jpg" alt="Фотография Вадима Ковалёва" width="240" height="240">
+                    <figcaption>Вадим Ковалёв — студент 1 курса группы ПИЖ-Б-О-26-1</figcaption>
+                </figure>
+                <p>
+                    Меня зовут Вадим. Я учусь на первом курсе университета в группе <a href="group.html">ПИЖ-Б-О-26-1</a>
+                    и начинаю изучать веб-разработку. В свободное время увлекаюсь играми и прогулками — подробнее об этом
+                    на странице <a href="hobbies.html">«Увлечения»</a>.
+                </p>
+            </article>
+        </section>
+
+        <section id="skills">
+            <h2>Навыки</h2>
+            <article>
+                <h3>Текущие компетенции</h3>
+                <ol>
+                    <li>
+                Продвинутая работа с компьютером
+                <ul>
+                    <li>Работа в командной строке и настройка рабочего окружения</li>
+                    <li>Резервное копирование, управление файлами и базовая диагностика неполадок</li>
+                    <li>Настройка программ и инструментов для учёбы и разработки</li>
+                </ul>
+                    <li>
+                        Начальное программирование
+                        <ul>
+                            <li>Решение простых алгоритмических задач</li>
+                            <li>Написание консольных программ на C++</li>
+                        </ul>
+                    </li>
+                    <li>
+                        Веб-разработка
+                        <ul>
+                            <li>Создание семантической структуры HTML-страницы</li>
+                            <li>Работа со списками, ссылками и изображениями</li>
+                        </ul>
+                    </li>
+                </ol>
+            </article>
+        </section>
+
+        <aside>
+            <h2>Ссылки на ресурсы</h2>
+            <p>
+                Исходный код учебных заданий я публикую на
+                <a href="https://github.com/Vadimode" target="_blank" rel="noopener noreferrer">GitHub</a>.
+            </p>
+            <p><a href="#biography">Вернуться к биографии</a></p>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Ковалёв Вадим. Все права защищены.</p>
+    </footer>
+</body>
+</html>
