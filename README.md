@@ -26,6 +26,6 @@
 
 1. Склонируйте репозиторий:
    ```bash
-   git clone -b frontend https://github.com
+   git clone -b frontend https://github.com/Vadimode/NCFU
    ```
 2. Откройте файл `index.html` из нужной папки (`lab1` или `lab2`) в любом современном браузере.
