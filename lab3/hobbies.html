@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Увлечения - Личный сайт</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Roboto:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <p>Личный сайт Вадима Ковалёва</p>
+        <nav aria-label="Основная навигация">
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="about.html">Обо мне</a></li>
+                <li><a href="friends.html">Друзья</a></li>
+                <li><a href="hobbies.html">Увлечения</a></li>
+                <li><a href="group.html">Группа</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Мои увлечения</h1>
+        <p><a href="#favorites">Перейти к любимым вещам</a></p>
+
+        <section id="hobbies-list">
+            <h2>Список увлечений</h2>
+            <p>
+                В свободное от учёбы и заданий по <a href="about.html">веб-разработке</a> время я люблю изучать что-то новое
+                и проводить время с <a href="friends.html">друзьями</a>.
+            </p>
+            <article>
+                <h3>Видеоигры</h3>
+                <img src="images/hobby-games.jpg" alt="Иллюстрация увлечения видеоиграми и гонками" width="180" height="130">
+                <ul>
+                    <li>Гонки</li>
+                    <li>Кооперативные игры с друзьями</li>
+                </ul>
+            </article>
+            <article>
+                <h3>Спорт и прогулки</h3>
+                <img src="images/hobby-walk.jpg" alt="Иллюстрация прогулок и катания на велосипеде" width="320" height="180">
+                <ul>
+                    <li>Катание на велосипеде летом</li>
+                    <li>Вечерние прогулки по городу</li>
+                </ul>
+            </article>
+        </section>
+
+        <section id="favorites">
+            <h2>Любимые вещи</h2>
+            <dl>
+                <dt>Любимая игра</dt>
+                <dd><span class="highlight">Counter-Strike</span></dd>
+                <dt>Любимый жанр музыки</dt>
+                <dd>Классическая</dd>
+            </dl>
+            <blockquote>
+                «Музыка помогает перезагрузиться после сложного учебного дня и настроиться на продуктивную работу».
+            </blockquote>
+        </section>
+
+        <aside>
+            <h2>Интересный факт</h2>
+            <p>
+                Классическая музыка отлично помогает настроиться на спокойный лад после динамичных матчей или долгого дня за компьютером.
+            </p>
+            <p>
+                Официальный сайт игры упомянут в качестве примера:
+                <a href="https://www.counter-strike.net/" target="_blank" rel="noopener noreferrer">Counter-Strike</a>.
+            </p>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Ковалёв Вадим.</p>
+    </footer>
+</body>
+</html>
